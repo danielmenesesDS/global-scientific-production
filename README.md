@@ -69,14 +69,20 @@ The reproducible analysis using the supplied World Bank download reports:
 
 Values are reproduced as provided by the World Bank dataset; decimal values are retained rather than rounded in the exported data.
 
-## Dashboard reconciliation note
+## Dashboard and EDA scope
 
-The supplied dashboard screenshot shows the United States ahead of China in the top-10 chart, while the source data's **2023-only** ranking places China first. This suggests that the chart may be aggregating multiple years or using a different date/filter configuration.
+This project presents two complementary analyses of global scientific production:
 
-The dashboard also displays KPI values that do not directly match the calculations in this reproducible pipeline. Before presenting those KPI values as 2023 metrics, review the Looker Studio date dimension, aggregation type, and country filter. The Python exports in `data/processed/` provide the reference values for 2023.
+- **Exploratory Data Analysis (EDA):** Examines country-level scientific publication rankings for 2023. China ranks first, followed by the United States and India.
+- **Interactive Dashboard:** Presents the cumulative scientific publication output across the 1996–2023 period, allowing comparisons between countries over the full observation window.
 
-The time-series chart is consistent with the source's global `WLD` series. The ranking should be configured with a 2023 year filter if its title says “Top 10 countries ... (2023)”.
+The two rankings use different temporal scopes and aggregation approaches. Therefore, their results are complementary rather than directly comparable.
 
+The dashboard includes:
+- Cumulative scientific production by country (1996–2023).
+- Geographical distribution of scientific production.
+- Top 10 countries by cumulative publication output.
+- Global evolution of scientific publications over time.
 ## Repository structure
 
 ```text
