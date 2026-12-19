@@ -1,0 +1,198 @@
+country,country_code,Indicator Name,Indicator Code,year,scientific_articles,world_bank_region,income_group,TableName
+China,CHN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,932711.93,East Asia & Pacific,Upper middle income,China
+United States,USA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,430843.27,North America,High income,United States
+India,IND,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,228174.31,South Asia,Lower middle income,India
+Germany,DEU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,108782.34,Europe & Central Asia,High income,Germany
+United Kingdom,GBR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,97535.98,Europe & Central Asia,High income,United Kingdom
+Japan,JPN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,96543.44,East Asia & Pacific,High income,Japan
+Russian Federation,RUS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,85558.11,Europe & Central Asia,High income,Russian Federation
+Italy,ITA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,82770.89,Europe & Central Asia,High income,Italy
+"Korea, Rep.",KOR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,71724.33,East Asia & Pacific,High income,"Korea, Rep."
+Canada,CAN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,63719.9,North America,High income,Canada
+France,FRA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,62180.46,Europe & Central Asia,High income,France
+Spain,ESP,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,60303.76,Europe & Central Asia,High income,Spain
+Brazil,BRA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,58292.04,Latin America & Caribbean,Upper middle income,Brazil
+"Iran, Islamic Rep.",IRN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,55085.25,Middle East & North Africa,Upper middle income,"Iran, Islamic Rep."
+Australia,AUS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,54589.08,East Asia & Pacific,High income,Australia
+Turkiye,TUR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,50180.49,Europe & Central Asia,Upper middle income,Türkiye
+Indonesia,IDN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,38992.0,East Asia & Pacific,Upper middle income,Indonesia
+Netherlands,NLD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,32207.08,Europe & Central Asia,High income,Netherlands
+Poland,POL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,31218.47,Europe & Central Asia,High income,Poland
+Saudi Arabia,SAU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,24594.79,Middle East & North Africa,High income,Saudi Arabia
+Malaysia,MYS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,23690.94,East Asia & Pacific,Upper middle income,Malaysia
+"Egypt, Arab Rep.",EGY,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,22854.4,Middle East & North Africa,Lower middle income,"Egypt, Arab Rep."
+Switzerland,CHE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,22803.86,Europe & Central Asia,High income,Switzerland
+Sweden,SWE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,21243.62,Europe & Central Asia,High income,Sweden
+Pakistan,PAK,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,20519.11,Middle East & North Africa,Lower middle income,Pakistan
+Mexico,MEX,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,18981.87,Latin America & Caribbean,Upper middle income,Mexico
+Portugal,PRT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,18225.29,Europe & Central Asia,High income,Portugal
+Belgium,BEL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,16816.32,Europe & Central Asia,High income,Belgium
+Iraq,IRQ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,16724.1,Middle East & North Africa,Upper middle income,Iraq
+Thailand,THA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,16656.15,East Asia & Pacific,Upper middle income,Thailand
+Denmark,DNK,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,15603.08,Europe & Central Asia,High income,Denmark
+Ukraine,UKR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,15498.36,Europe & Central Asia,Upper middle income,Ukraine
+South Africa,ZAF,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,14949.03,Sub-Saharan Africa,Upper middle income,South Africa
+Austria,AUT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13845.8,Europe & Central Asia,High income,Austria
+Israel,ISR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13844.24,Middle East & North Africa,High income,Israel
+Norway,NOR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13756.15,Europe & Central Asia,High income,Norway
+Greece,GRC,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13551.59,Europe & Central Asia,High income,Greece
+Czechia,CZE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13409.42,Europe & Central Asia,High income,Czechia
+Singapore,SGP,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,11893.6,East Asia & Pacific,High income,Singapore
+Finland,FIN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,11224.2,Europe & Central Asia,High income,Finland
+Romania,ROU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,10712.88,Europe & Central Asia,High income,Romania
+Viet Nam,VNM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,10644.49,East Asia & Pacific,Upper middle income,Viet Nam
+Nigeria,NGA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,9799.39,Sub-Saharan Africa,Lower middle income,Nigeria
+Morocco,MAR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,9724.77,Middle East & North Africa,Lower middle income,Morocco
+Colombia,COL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,9183.73,Latin America & Caribbean,Upper middle income,Colombia
+Ireland,IRL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8719.61,Europe & Central Asia,High income,Ireland
+Argentina,ARG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8589.35,Latin America & Caribbean,Upper middle income,Argentina
+Chile,CHL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8573.42,Latin America & Caribbean,High income,Chile
+Hungary,HUN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8260.49,Europe & Central Asia,High income,Hungary
+Bangladesh,BGD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8259.38,South Asia,Lower middle income,Bangladesh
+New Zealand,NZL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8096.23,East Asia & Pacific,High income,New Zealand
+Algeria,DZA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,7676.5,Middle East & North Africa,Upper middle income,Algeria
+United Arab Emirates,ARE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,7075.14,Middle East & North Africa,High income,United Arab Emirates
+Ethiopia,ETH,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,6727.91,Sub-Saharan Africa,Low income,Ethiopia
+Croatia,HRV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5503.53,Europe & Central Asia,High income,Croatia
+Tunisia,TUN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5492.92,Middle East & North Africa,Lower middle income,Tunisia
+Jordan,JOR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5419.23,Middle East & North Africa,Upper middle income,Jordan
+Slovak Republic,SVK,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5332.18,Europe & Central Asia,High income,Slovak Republic
+Peru,PER,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5241.67,Latin America & Caribbean,Upper middle income,Peru
+Serbia,SRB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5173.1,Europe & Central Asia,Upper middle income,Serbia
+Bulgaria,BGR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,4998.4,Europe & Central Asia,High income,Bulgaria
+Philippines,PHL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,4752.21,East Asia & Pacific,Upper middle income,Philippines
+Uzbekistan,UZB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,4624.44,Europe & Central Asia,Lower middle income,Uzbekistan
+Kazakhstan,KAZ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3818.58,Europe & Central Asia,Upper middle income,Kazakhstan
+Slovenia,SVN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3567.56,Europe & Central Asia,High income,Slovenia
+Ecuador,ECU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3529.8,Latin America & Caribbean,Upper middle income,Ecuador
+Ghana,GHA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3269.86,Sub-Saharan Africa,Lower middle income,Ghana
+Lithuania,LTU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2673.09,Europe & Central Asia,High income,Lithuania
+Qatar,QAT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2471.29,Middle East & North Africa,High income,Qatar
+Sri Lanka,LKA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2321.86,South Asia,Upper middle income,Sri Lanka
+Lebanon,LBN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2079.31,Middle East & North Africa,Lower middle income,Lebanon
+Kenya,KEN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2078.83,Sub-Saharan Africa,Lower middle income,Kenya
+Cyprus,CYP,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1764.12,Europe & Central Asia,High income,Cyprus
+Estonia,EST,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1753.58,Europe & Central Asia,High income,Estonia
+Latvia,LVA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1736.07,Europe & Central Asia,High income,Latvia
+Oman,OMN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1640.31,Middle East & North Africa,High income,Oman
+Nepal,NPL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1590.74,South Asia,Lower middle income,Nepal
+Cameroon,CMR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1546.9,Sub-Saharan Africa,Lower middle income,Cameroon
+Azerbaijan,AZE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1544.24,Europe & Central Asia,Upper middle income,Azerbaijan
+Tanzania,TZA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1452.53,Sub-Saharan Africa,Lower middle income,Tanzania
+Belarus,BLR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1429.41,Europe & Central Asia,Upper middle income,Belarus
+Uganda,UGA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1423.59,Sub-Saharan Africa,Low income,Uganda
+Kuwait,KWT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1395.04,Middle East & North Africa,High income,Kuwait
+Cuba,CUB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1216.63,Latin America & Caribbean,Upper middle income,Cuba
+Luxembourg,LUX,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1175.75,Europe & Central Asia,High income,Luxembourg
+Bosnia and Herzegovina,BIH,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1082.64,Europe & Central Asia,Upper middle income,Bosnia and Herzegovina
+Uruguay,URY,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,1059.81,Latin America & Caribbean,High income,Uruguay
+West Bank and Gaza,PSE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,861.66,Middle East & North Africa,Lower middle income,West Bank and Gaza
+Armenia,ARM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,801.49,Europe & Central Asia,Upper middle income,Armenia
+Bahrain,BHR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,718.3,Middle East & North Africa,High income,Bahrain
+Iceland,ISL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,715.97,Europe & Central Asia,High income,Iceland
+Costa Rica,CRI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,660.82,Latin America & Caribbean,High income,Costa Rica
+Georgia,GEO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,649.57,Europe & Central Asia,Upper middle income,Georgia
+Syrian Arab Republic,SYR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,645.85,Middle East & North Africa,Low income,Syrian Arab Republic
+Puerto Rico (US),PRI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,604.62,Latin America & Caribbean,High income,Puerto Rico (US)
+Zimbabwe,ZWE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,519.85,Sub-Saharan Africa,Lower middle income,Zimbabwe
+Burkina Faso,BFA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,519.72,Sub-Saharan Africa,Low income,Burkina Faso
+Brunei Darussalam,BRN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,501.5,East Asia & Pacific,High income,Brunei Darussalam
+North Macedonia,MKD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,498.97,Europe & Central Asia,Upper middle income,North Macedonia
+Malta,MLT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,497.77,Middle East & North Africa,High income,Malta
+Kosovo,XKX,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,495.34,Europe & Central Asia,Upper middle income,Kosovo
+Senegal,SEN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,489.62,Sub-Saharan Africa,Lower middle income,Senegal
+"Venezuela, RB",VEN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,474.63,Latin America & Caribbean,Lower middle income,"Venezuela, RB"
+Sudan,SDN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,470.62,Sub-Saharan Africa,Low income,Sudan
+Libya,LBY,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,443.08,Middle East & North Africa,Upper middle income,Libya
+Benin,BEN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,437.17,Sub-Saharan Africa,Lower middle income,Benin
+Rwanda,RWA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,433.51,Sub-Saharan Africa,Low income,Rwanda
+"Yemen, Rep.",YEM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,404.01,Middle East & North Africa,Low income,"Yemen, Rep."
+Cote d'Ivoire,CIV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,391.71,Sub-Saharan Africa,Lower middle income,Côte d'Ivoire
+Botswana,BWA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,383.84,Sub-Saharan Africa,Upper middle income,Botswana
+Malawi,MWI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,377.51,Sub-Saharan Africa,Low income,Malawi
+Zambia,ZMB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,367.3,Sub-Saharan Africa,Lower middle income,Zambia
+Moldova,MDA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,335.06,Europe & Central Asia,Upper middle income,Moldova
+Kyrgyz Republic,KGZ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,326.91,Europe & Central Asia,Lower middle income,Kyrgyz Republic
+Albania,ALB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,319.46,Europe & Central Asia,Upper middle income,Albania
+Panama,PAN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,282.01,Latin America & Caribbean,High income,Panama
+Mongolia,MNG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,276.87,East Asia & Pacific,Upper middle income,Mongolia
+"Korea, Dem. People's Rep.",PRK,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,269.28,East Asia & Pacific,Low income,"Korea, Dem. People's Rep."
+Montenegro,MNE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,254.67,Europe & Central Asia,Upper middle income,Montenegro
+Paraguay,PRY,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,253.35,Latin America & Caribbean,Upper middle income,Paraguay
+Trinidad and Tobago,TTO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,245.56,Latin America & Caribbean,High income,Trinidad and Tobago
+"Congo, Dem. Rep.",COD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,243.06,Sub-Saharan Africa,Low income,"Congo, Dem. Rep."
+Myanmar,MMR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,233.94,East Asia & Pacific,Lower middle income,Myanmar
+Namibia,NAM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,231.33,Sub-Saharan Africa,Lower middle income,Namibia
+Fiji,FJI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,217.87,East Asia & Pacific,Upper middle income,Fiji
+Mauritius,MUS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,205.31,Sub-Saharan Africa,Upper middle income,Mauritius
+Mozambique,MOZ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,204.82,Sub-Saharan Africa,Low income,Mozambique
+Cambodia,KHM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,200.77,East Asia & Pacific,Lower middle income,Cambodia
+Bolivia,BOL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,196.72,Latin America & Caribbean,Lower middle income,Bolivia
+Afghanistan,AFG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,168.85,Middle East & North Africa,Low income,Afghanistan
+Jamaica,JAM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,161.41,Latin America & Caribbean,Upper middle income,Jamaica
+Tajikistan,TJK,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,158.35,Europe & Central Asia,Lower middle income,Tajikistan
+Madagascar,MDG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,153.44,Sub-Saharan Africa,Low income,Madagascar
+"Somalia, Fed. Rep.",SOM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,151.88,Sub-Saharan Africa,Low income,"Somalia, Fed. Rep."
+Togo,TGO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,135.94,Sub-Saharan Africa,Lower middle income,Togo
+Honduras,HND,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,130.35,Latin America & Caribbean,Lower middle income,Honduras
+Mali,MLI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,116.65,Sub-Saharan Africa,Low income,Mali
+Guatemala,GTM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,108.83,Latin America & Caribbean,Upper middle income,Guatemala
+Dominican Republic,DOM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,104.52,Latin America & Caribbean,Upper middle income,Dominican Republic
+Bhutan,BTN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,102.52,South Asia,Lower middle income,Bhutan
+"Congo, Rep.",COG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,95.66,Sub-Saharan Africa,Lower middle income,"Congo, Rep."
+Gabon,GAB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,90.57,Sub-Saharan Africa,Upper middle income,Gabon
+Niger,NER,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,90.18,Sub-Saharan Africa,Low income,Niger
+Sierra Leone,SLE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,86.32,Sub-Saharan Africa,Low income,Sierra Leone
+"Gambia, The",GMB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,79.8,Sub-Saharan Africa,Low income,"Gambia, The"
+Lao PDR,LAO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,72.2,East Asia & Pacific,Lower middle income,Lao PDR
+Papua New Guinea,PNG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,69.76,East Asia & Pacific,Lower middle income,Papua New Guinea
+El Salvador,SLV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,64.56,Latin America & Caribbean,Upper middle income,El Salvador
+Lesotho,LSO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,60.18,Sub-Saharan Africa,Lower middle income,Lesotho
+Barbados,BRB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,56.79,Latin America & Caribbean,High income,Barbados
+Guinea,GIN,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,54.9,Sub-Saharan Africa,Lower middle income,Guinea
+Chad,TCD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,52.36,Sub-Saharan Africa,Low income,Chad
+Liechtenstein,LIE,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,51.21,Europe & Central Asia,High income,Liechtenstein
+Angola,AGO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,50.27,Sub-Saharan Africa,Lower middle income,Angola
+Guyana,GUY,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,49.61,Latin America & Caribbean,High income,Guyana
+Mauritania,MRT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,46.84,Sub-Saharan Africa,Lower middle income,Mauritania
+Grenada,GRD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,42.49,Latin America & Caribbean,Upper middle income,Grenada
+Nicaragua,NIC,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,40.65,Latin America & Caribbean,Lower middle income,Nicaragua
+Greenland,GRL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,38.42,Europe & Central Asia,High income,Greenland
+Haiti,HTI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,37.83,Latin America & Caribbean,Lower middle income,Haiti
+Monaco,MCO,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,37.23,Europe & Central Asia,High income,Monaco
+Burundi,BDI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,36.26,Sub-Saharan Africa,Low income,Burundi
+St. Kitts and Nevis,KNA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,35.5,Latin America & Caribbean,High income,St. Kitts and Nevis
+Maldives,MDV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,31.74,South Asia,Upper middle income,Maldives
+Liberia,LBR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,31.54,Sub-Saharan Africa,Low income,Liberia
+Turkmenistan,TKM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,31.31,Europe & Central Asia,Upper middle income,Turkmenistan
+Eswatini,SWZ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,30.94,Sub-Saharan Africa,Lower middle income,Eswatini
+Eritrea,ERI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,29.08,Sub-Saharan Africa,Low income,Eritrea
+Suriname,SUR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,26.34,Latin America & Caribbean,Upper middle income,Suriname
+Central African Republic,CAF,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,25.75,Sub-Saharan Africa,Low income,Central African Republic
+Samoa,WSM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,21.85,East Asia & Pacific,Upper middle income,Samoa
+Timor-Leste,TLS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,20.7,East Asia & Pacific,Lower middle income,Timor-Leste
+San Marino,SMR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,20.09,Europe & Central Asia,High income,San Marino
+Cabo Verde,CPV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,18.34,Sub-Saharan Africa,Upper middle income,Cabo Verde
+Belize,BLZ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,18.02,Latin America & Caribbean,Upper middle income,Belize
+Djibouti,DJI,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,17.48,Middle East & North Africa,Lower middle income,Djibouti
+South Sudan,SSD,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,17.18,Sub-Saharan Africa,Low income,South Sudan
+Seychelles,SYC,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,15.17,Sub-Saharan Africa,High income,Seychelles
+"Bahamas, The",BHS,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,14.98,Latin America & Caribbean,High income,"Bahamas, The"
+Solomon Islands,SLB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,14.84,East Asia & Pacific,Lower middle income,Solomon Islands
+Guinea-Bissau,GNB,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13.7,Sub-Saharan Africa,Low income,Guinea-Bissau
+Antigua and Barbuda,ATG,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,13.43,Latin America & Caribbean,High income,Antigua and Barbuda
+Vanuatu,VUT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,11.87,East Asia & Pacific,Lower middle income,Vanuatu
+Andorra,AND,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,11.09,Europe & Central Asia,High income,Andorra
+Comoros,COM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,8.01,Sub-Saharan Africa,Lower middle income,Comoros
+Palau,PLW,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,5.04,East Asia & Pacific,High income,Palau
+Tonga,TON,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,4.85,East Asia & Pacific,Upper middle income,Tonga
+Sao Tome and Principe,STP,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,4.71,Sub-Saharan Africa,Lower middle income,São Tomé and Principe
+"Micronesia, Fed. Sts.",FSM,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3.74,East Asia & Pacific,Upper middle income,"Micronesia, Fed. Sts."
+Dominica,DMA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3.7,Latin America & Caribbean,Upper middle income,Dominica
+Equatorial Guinea,GNQ,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,3.44,Sub-Saharan Africa,Upper middle income,Equatorial Guinea
+St. Vincent and the Grenadines,VCT,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2.69,Latin America & Caribbean,Upper middle income,St. Vincent and the Grenadines
+St. Lucia,LCA,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2.54,Latin America & Caribbean,Upper middle income,St. Lucia
+Kiribati,KIR,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,2.14,East Asia & Pacific,Lower middle income,Kiribati
+Marshall Islands,MHL,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,0.92,East Asia & Pacific,Upper middle income,Marshall Islands
+Tuvalu,TUV,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,0.42,East Asia & Pacific,Upper middle income,Tuvalu
+Naoero,NRU,Scientific and technical journal articles,IP.JRN.ARTC.SC,2023,0.13,East Asia & Pacific,High income,Naoero
